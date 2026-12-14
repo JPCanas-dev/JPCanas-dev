@@ -55,6 +55,7 @@
   <br /><br />
   <!-- DevOps & Herramientas -->
   <img src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://custom-icon-badges.demolab.com/badge/AWS-232F3E?style=for-the-badge&logo=aws&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Metodologías_Ágiles-20232A?style=for-the-badge&logo=jira&logoColor=6DB33F" alt="Agile" />
 </div>
